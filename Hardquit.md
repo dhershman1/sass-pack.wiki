@@ -7,6 +7,7 @@ If an error arises the build will stop and throw an npm error. Useful for builds
 To use hardquit simply add `-q` or `--hardquit` to the CLI or `hardquit: true` to the API
 
 like so:
+
 `sass-pack -o public/css -s src/app,public/scss/themes -m src/config/css_manifest.json -q`
 
 OR
