@@ -1,5 +1,3 @@
-# Using Hard Quit
-
 The hard quit option was added if the user wishes for sass-pack to perform a process.exit(1) if any issue at all (including sass syntax errors) triggers a reject in the promise chain.
 
 If an error arises the build will stop and throw an npm error. Useful for builds that are going to prod mainly. 
